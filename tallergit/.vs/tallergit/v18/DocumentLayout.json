@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{64B38E12-CBE2-41BF-9BC5-89552C95CC99}|tallergit.csproj|c:\\users\\aronn\\desktop\\tallergit\\sistema-escolar\\tallergit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{64B38E12-CBE2-41BF-9BC5-89552C95CC99}|tallergit.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64B38E12-CBE2-41BF-9BC5-89552C95CC99}|tallergit.csproj|c:\\users\\aronn\\desktop\\tallergit\\sistema-escolar\\tallergit\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{64B38E12-CBE2-41BF-9BC5-89552C95CC99}|tallergit.csproj|solutionrelative:form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -31,6 +35,18 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\aronn\\Desktop\\tallergit\\sistema-escolar\\tallergit\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "C:\\Users\\aronn\\Desktop\\tallergit\\sistema-escolar\\tallergit\\Form1.resx",
+              "RelativeToolTip": "Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-29T07:01:05.212Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
